@@ -5,14 +5,14 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.3.4</version>
+        <version>3.3.5</version>
         <relativePath/> 
     </parent>
     <groupId>com.duoc</groupId>
     <artifactId>seguridadcalidad</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>seguridadcalidad</name>
-    <description>Proyecto Unidos por Los Animales - Seguridad y Calidad</description>
+    <description>Proyecto Unidos por Los Animales - Seguridad y Calidad (Versión Corregida)</description>
 
     <properties>
         <java.version>17</java.version>
@@ -49,18 +49,18 @@
         <dependency>
             <groupId>io.jsonwebtoken</groupId>
             <artifactId>jjwt-api</artifactId>
-            <version>0.11.5</version>
+            <version>0.12.6</version>
         </dependency>
         <dependency>
             <groupId>io.jsonwebtoken</groupId>
             <artifactId>jjwt-impl</artifactId>
-            <version>0.11.5</version>
+            <version>0.12.6</version>
             <scope>runtime</scope>
         </dependency>
         <dependency>
             <groupId>io.jsonwebtoken</groupId>
             <artifactId>jjwt-jackson</artifactId>
-            <version>0.11.5</version>
+            <version>0.12.6</version>
             <scope>runtime</scope>
         </dependency>
 
